@@ -4,6 +4,16 @@ window.USEFUL_VERSION_LOG = {
   "app": "Keyboard & Mouse Tester",
   "entries": [
     {
+      "version": "1.2",
+      "date": "2026-12-31",
+      "notes": [
+        "Typing speed test with your most missed keys",
+        "Reaction time, clicks per second and mouse aim",
+        "Scroll wheel and drag test",
+        "Gamepad test with stick drift and vibration"
+      ]
+    },
+    {
       "version": "1.1",
       "date": "2026-12-04",
       "notes": [

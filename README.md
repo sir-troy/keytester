@@ -4,7 +4,7 @@ Test every key, mouse button and the scroll wheel, right in your browser.
 
 **Live:** https://keytester.useful-indeed.com
 
-Keyboard & Mouse Tester shows a full-size keyboard on screen. Press each key and it turns green, so dead or unresponsive keys are easy to spot. It warns about key chatter (one press typing twice), checks how many keys your keyboard can report at once, and tests every mouse button, the side buttons, the scroll wheel and tilt. It also flags mouse buttons that double-click by themselves and estimates your mouse polling rate.
+Keyboard & Mouse Tester shows a full-size keyboard on screen. Press each key and it turns green, so dead or unresponsive keys are easy to spot. It warns about key chatter (one press typing twice), checks how many keys your keyboard can report at once, and tests every mouse button, the side buttons, the scroll wheel and tilt. It also flags mouse buttons that double-click by themselves and estimates your mouse polling rate. It also tests your typing speed, reaction time, clicks per second, mouse aim, scroll wheel and gamepad.
 
 ## How to use
 
@@ -15,7 +15,7 @@ Keyboard & Mouse Tester shows a full-size keyboard on screen. Press each key and
 
 ## Privacy
 
-Everything runs in your browser. Nothing is stored. Key presses, clicks and the event log exist only in the open page and are erased when you close or refresh it.
+Everything runs in your browser. Key presses, clicks and the event log exist only in the open page and are erased when you close or refresh it. Only your best scores in the speed tests are kept in this browser (local storage).
 
 Part of [useful-indeed](https://useful-indeed.com) — a growing shelf of small, free web tools.
 
